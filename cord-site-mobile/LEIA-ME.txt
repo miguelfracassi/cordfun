@@ -1,0 +1,5 @@
+Cord Engenharia de Software - site estatico pronto para publicar
+
+Suba o CONTEUDO desta pasta (index.html fica na raiz) na Vercel: framework "Other", sem build command, output/root = raiz.
+Paginas: / /servicos/ /sistemas-para-discord/ /dashboards/ /sites/ /sobre-nos/ /seja-cord/ /seja-cliente/ /resultados/ /depoimentos/ /faq/ /contato/
+Pendente no FAQ: textos "[ESCREVA AQUI ...]" (prazo dos projetos e Seja Cord) em faq/index.html.
