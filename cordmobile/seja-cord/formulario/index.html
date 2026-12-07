@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formulário · Seja Cord</title>
+<link rel="icon" href="/assets/logo.png">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Inter Tight',system-ui,sans-serif;color:#0a0a0a;background:#fff}
+a{color:inherit}
+.lime{background:#D6F65B;color:#0a0a0a;border-radius:999px;padding:13px 22px;text-decoration:none;font-weight:500;font-size:16px;transition:transform .2s,box-shadow .2s;display:inline-block}
+.lime:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(214,246,91,.5)}
+.ghost{background:#0B4FB0;color:#fff;border-radius:999px;padding:13px 22px;text-decoration:none;font-weight:500;font-size:16px;display:inline-block;transition:background .2s}.ghost:hover{background:#093f8f}
+.hero{margin:12px;border-radius:32px;color:#fff;background:radial-gradient(ellipse 55% 16% at 18% 100%,#fff 0,rgba(255,255,255,0) 70%),radial-gradient(ellipse 45% 14% at 82% 98%,#fff 0,rgba(255,255,255,0) 70%),linear-gradient(180deg,#0B5FD6 0%,#2B8FF0 55%,#8CC8FF 100%)}
+.card{border-radius:24px;padding:28px;box-sizing:border-box;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(10,40,100,.18)}
+.h2{font-size:56px;line-height:1.05;letter-spacing:-.03em;font-weight:500;margin:0}
+.wrap{max-width:1296px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.eb{display:inline-block;background:#EAF3FF;color:#0B5FD6;border-radius:999px;padding:7px 16px;font-size:15px;font-weight:500}
+.hero .eb{background:rgba(255,255,255,.22);color:#fff}
+.chip{display:inline-block;width:52px;height:52px;border-radius:50%;vertical-align:middle}
+@keyframes menuIn{from{opacity:0;transform:translateY(-10px) scale(.97)}to{opacity:1;transform:none}}
+.m{padding:12px 16px;border-radius:16px;text-decoration:none;font-size:17px;transition:background .15s}.m:hover{background:rgba(255,255,255,.6)}
+.fl{color:#cfcfcf;text-decoration:none;font-size:16px}.fl:hover{color:#fff}
+</style>
+<link rel="stylesheet" href="/assets/mobile.css">
+<link rel="stylesheet" href="/assets/form.css">
+</head>
+<body>
+
+<div>
+<div class="hero"><div style="position:relative;padding:16px 16px 0"><div style="display:flex;align-items:center;justify-content:space-between;background:linear-gradient(135deg,rgba(255,255,255,.38),rgba(255,255,255,.12));backdrop-filter:blur(20px) saturate(1.6);-webkit-backdrop-filter:blur(20px) saturate(1.6);border:1px solid rgba(255,255,255,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.75),0 10px 36px rgba(10,40,100,.25);border-radius:999px;padding:10px 10px 10px 26px"><a href="/" style="display:flex"><div role="img" aria-label="Cord Bots" style="width:120px;height:40px;background:#fff;-webkit-mask:url(/assets/logo.png) center/contain no-repeat;mask:url(/assets/logo.png) center/contain no-repeat;-webkit-mask-source-type:luminance;mask-mode:luminance"></div></a><div style="display:flex;gap:10px;align-items:center"><a target="_blank" rel="noopener" class="lime" href="https://discord.gg/aZwXUQzVJk">Entrar no Discord</a><button onclick="toggleMenu()" aria-label="Abrir menu" style="width:50px;height:50px;border-radius:50%;border:0;background:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center"><svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><path d="M1 2h20M1 8h20M1 14h20" stroke="#0a0a0a" stroke-width="2.4" stroke-linecap="round"/></svg></button></div></div><div id="menu" style="display:none"><div style="animation:menuIn .25s ease;transform-origin:top right;position:absolute;right:26px;top:84px;z-index:20;width:480px;background:linear-gradient(135deg,rgba(255,255,255,.7),rgba(255,255,255,.45));color:#0a0a0a;border-radius:28px;padding:16px;backdrop-filter:blur(28px) saturate(1.8);-webkit-backdrop-filter:blur(28px) saturate(1.8);border:1px solid rgba(255,255,255,.7);box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 24px 60px rgba(10,40,100,.3);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px"><a class="m" href="/">Início</a><a class="m" href="/servicos/">Serviços</a><a class="m" href="/sistemas-para-discord/">Sistemas para Discord</a><a class="m" href="/dashboards/">Dashboards</a><a class="m" href="/sites/">Sites</a><a class="m" href="/sobre-nos/">Sobre nós</a><a class="m" href="/seja-cord/">Seja Cord</a><a class="m" href="/seja-cliente/">Seja cliente</a><a class="m" href="/resultados/">Resultados</a><a class="m" href="/depoimentos/">Depoimentos</a><a class="m" href="/faq/">Perguntas frequentes</a><a class="m" href="/contato/">Contato</a></div></div></div><div style="padding:70px 24px 120px;text-align:center"><h1 class="h2" style="font-size:72px;margin-top:0">Formulário</h1><p style="font-size:19px;line-height:1.5;max-width:620px;margin:20px auto 0;opacity:.95">Conte um pouco sobre você e a área em que quer atuar.</p></div></div>
+<div class="f-wrap">
+
+<section id="termos" class="f-panel">
+<span class="eb">Antes de começar</span>
+<h2 style="margin-top:14px">Leia os termos</h2>
+<p>Para fazer parte da Cord, a gente precisa conhecer você. Veja abaixo como cuidamos das suas informações e como funciona a participação na equipe.</p>
+
+<h3>Quais dados pedimos</h3>
+<p>Nome completo, data de nascimento, Discord, e-mail, telefone, disponibilidade, cargo escolhido e as respostas das perguntas do cargo.</p>
+
+<h3>Para que usamos</h3>
+<p>Somente para avaliar a sua candidatura e entrar em contato com você sobre o processo. Não vendemos nem repassamos seus dados a terceiros.</p>
+
+<h3>Quem pode ver</h3>
+<p>Apenas a equipe da Cord, em um painel protegido por senha. Seus dados ficam guardados em banco de dados seguro.</p>
+
+<h3>Por quanto tempo guardamos</h3>
+<p>Enquanto durar o processo de seleção. Você pode pedir a exclusão dos seus dados a qualquer momento falando com a gente no nosso Discord.</p>
+
+<h3>Cord IA</h3>
+<p>Se usar a Cord IA para escolher o seu cargo, o texto da conversa é processado por um serviço externo de inteligência artificial (Groq). Por isso, não escreva dados pessoais (nome, telefone, e-mail) na conversa. Os dados do formulário não são enviados para a IA.</p>
+
+<h3>Sobre trabalhar na Cord</h3>
+<ul><li>Participar da equipe da Cord <b>não gera remuneração</b>: você não recebe salário nem pagamento por trabalhar na Cord.</li>
+<li>Enviar o formulário não garante vaga. A equipe analisa cada candidatura.</li>
+<li>Você precisa informar dados verdadeiros e pode sair da equipe quando quiser.</li></ul>
+
+<label class="f-check"><input type="checkbox" id="aceito"><span>Li os termos e concordo com o tratamento dos meus dados para fins de seleção na Cord.</span></label>
+<button type="button" id="btnTermos" class="lime f-btn" disabled>Continuar para o formulário</button>
+</section>
+
+<form id="form" hidden novalidate autocomplete="on">
+<div class="f-hp" aria-hidden="true"><label>Não preencha <input type="text" id="site" tabindex="-1" autocomplete="off"></label></div>
+
+<section class="f-sec">
+<span class="f-num">1</span>
+<h2>Sobre você</h2>
+<p class="f-sub">Preencha com os seus dados verdadeiros.</p>
+<div class="f-grid">
+<div class="f-field full"><label for="nome">Nome Completo</label><input id="nome" type="text" autocomplete="name" maxlength="120"></div>
+<div class="f-field"><label for="nasc">Data de Nascimento</label><input id="nasc" type="date" autocomplete="bday" min="1920-01-01"></div>
+<div class="f-field"><label for="discord">Discord</label><input id="discord" type="text" placeholder="seu_usuario" maxlength="80"><span class="f-hint">Seu nome de usuário no Discord.</span></div>
+<div class="f-field"><label for="email">E-mail</label><input id="email" type="email" autocomplete="email" placeholder="voce@email.com" maxlength="160"></div>
+<div class="f-field"><label for="tel">Telefone</label><input id="tel" type="tel" autocomplete="tel" placeholder="(00) 00000-0000" maxlength="30"></div>
+</div>
+</section>
+
+<section class="f-sec">
+<span class="f-num">2</span>
+<h2>Disponibilidade</h2>
+<p class="f-sub">Em quais períodos do dia você consegue ajudar?</p>
+<div class="f-opts" id="disps"><label class="f-opt"><input type="radio" name="disp" value="Manhã"><span>Manhã</span></label><label class="f-opt"><input type="radio" name="disp" value="Tarde"><span>Tarde</span></label><label class="f-opt"><input type="radio" name="disp" value="Noite"><span>Noite</span></label><label class="f-opt"><input type="radio" name="disp" value="Manhã e Tarde"><span>Manhã e Tarde</span></label><label class="f-opt"><input type="radio" name="disp" value="Tarde e Noite"><span>Tarde e Noite</span></label><label class="f-opt"><input type="radio" name="disp" value="Manhã e Noite"><span>Manhã e Noite</span></label><label class="f-opt"><input type="radio" name="disp" value="Manhã, Tarde e Noite"><span>Manhã, Tarde e Noite</span></label></div>
+</section>
+
+<section class="f-sec" id="secArea">
+<span class="f-num">3</span>
+<h2>Vamos escolher sua área?</h2>
+<p class="f-sub">Escolha o cargo que mais combina com você, ou peça ajuda para a nossa IA.</p>
+
+<button type="button" class="f-ai" id="aiToggle" aria-expanded="false" aria-controls="aiPanel"><span class="f-spark"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l1.9 5.6L19.5 9.5l-5.6 1.9L12 17l-1.9-5.6L4.5 9.5l5.6-1.9L12 2zM19 15l.9 2.6 2.6.9-2.6.9L19 22l-.9-2.6-2.6-.9 2.6-.9L19 15z" fill="#fff"/></svg></span><span><b>Pedir pra Cord IA me ajudar com minha escolha</b><span class="t">Conte do que você gosta e ela sugere um cargo.</span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="f-aipanel" id="aiPanel" hidden>
+<div class="f-chat" id="chat" aria-live="polite"></div>
+<div class="f-confirm" id="confirmBox"></div>
+<div class="f-send"><input id="aiIn" type="text" placeholder="Escreva aqui..." maxlength="600" aria-label="Mensagem para a Cord IA"><button type="button" id="aiSend">Enviar</button></div>
+</div>
+
+<div class="f-opts" id="roles"></div>
+<div class="f-field" id="outroBox" hidden><label for="outro">Quais?</label><input id="outro" type="text" placeholder="Qual cargo você tem em mente?" maxlength="120"></div>
+</section>
+
+<section class="f-sec" id="secPerguntas" hidden>
+<span class="f-num">4</span>
+<h2 id="perguntasTitulo">Perguntas</h2>
+<p class="f-sub">Só mais algumas perguntas para a gente te conhecer melhor.</p>
+<div id="perguntas"></div>
+</section>
+
+<div class="f-erro" id="erro" role="alert" hidden></div>
+<div class="f-submit"><button type="submit" id="enviar" class="lime f-btn">Enviar candidatura</button><a href="/seja-cord/" style="color:#555">Voltar</a></div>
+</form>
+
+<section id="obrigado" class="f-panel f-ok" hidden>
+<div class="f-tick"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#0a0a0a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<h2>Candidatura enviada!</h2>
+<p>Obrigado por querer fazer parte da Cord. Nossa equipe vai analisar tudo e entrar em contato pelo Discord ou e-mail.</p>
+<p style="margin-top:28px"><a class="lime" href="/">Voltar ao início</a></p>
+</section>
+
+</div>
+<div style="background:#F1F1F1;margin:12px;border-radius:32px;padding:56px 48px 36px"><div style="display:flex;justify-content:space-between;align-items:flex-start;gap:40px"><div><div role="img" aria-label="Cord Bots" style="width:150px;height:50px;background:#0a0a0a;-webkit-mask:url(/assets/logo.png) left center/contain no-repeat;mask:url(/assets/logo.png) left center/contain no-repeat;-webkit-mask-source-type:luminance;mask-mode:luminance"></div><p style="max-width:360px;color:#444;margin:18px 0 0;line-height:1.5">Estamos construindo rendas financeiras e trabalho digitalmente.</p><a target="_blank" rel="noopener" class="lime" href="https://discord.gg/aZwXUQzVJk" style="margin-top:20px">Entrar no Discord</a></div><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 56px;font-size:16px"><a style="color:#0a0a0a;text-decoration:none" href="/">Início</a><a style="color:#0a0a0a;text-decoration:none" href="/servicos/">Serviços</a><a style="color:#0a0a0a;text-decoration:none" href="/sistemas-para-discord/">Sistemas para Discord</a><a style="color:#0a0a0a;text-decoration:none" href="/dashboards/">Dashboards</a><a style="color:#0a0a0a;text-decoration:none" href="/sites/">Sites</a><a style="color:#0a0a0a;text-decoration:none" href="/sobre-nos/">Sobre nós</a><a style="color:#0a0a0a;text-decoration:none" href="/seja-cord/">Seja Cord</a><a style="color:#0a0a0a;text-decoration:none" href="/seja-cliente/">Seja cliente</a><a style="color:#0a0a0a;text-decoration:none" href="/resultados/">Resultados</a><a style="color:#0a0a0a;text-decoration:none" href="/depoimentos/">Depoimentos</a><a style="color:#0a0a0a;text-decoration:none" href="/faq/">Perguntas frequentes</a><a style="color:#0a0a0a;text-decoration:none" href="/contato/">Contato</a></div></div><div style="display:flex;align-items:center;gap:14px;margin-top:48px;padding-top:24px;border-top:1px solid #d6d6d6;color:#444">Isso é um projeto de <img src="/assets/beat.png" alt="beat" style="height:40px"></div></div>
+</div>
+
+<script>
+function toggleMenu(){var m=document.getElementById('menu');if(m)m.style.display=m.style.display==='block'?'none':'block';}
+document.addEventListener('click',function(e){var m=document.getElementById('menu');if(!m||m.style.display!=='block')return;
+ if(!m.contains(e.target)&&!e.target.closest('button[aria-label="Abrir menu"]'))m.style.display='none';});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.getElementById('menu');if(m)m.style.display='none';}});
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]});}
+</script>
+<script src="/assets/form.js"></script>
+</body>
+</html>

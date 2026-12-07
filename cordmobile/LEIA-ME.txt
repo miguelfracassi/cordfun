@@ -1,0 +1,16 @@
+Cord Engenharia de Software - site na Vercel (estatico + funcoes em /api)
+
+Suba esta pasta inteira na Vercel (index.html na raiz, package.json e pasta api/ junto). Framework "Other", sem build command.
+A Vercel instala sozinha a dependencia @neondatabase/serverless do package.json.
+
+Variaveis de ambiente (Settings > Environment Variables):
+  DATABASE_URL     string de conexao do Neon (postgres://...)
+  GROQ_API_KEY     chave de console.groq.com (Cord IA que ajuda a escolher o cargo)
+  ADMIN_PASSWORD   senha para entrar em /seja-cord/candidaturas/
+  GROQ_MODEL       (opcional) padrao: llama-3.3-70b-versatile
+Depois de adicionar as variaveis, faca um novo deploy.
+
+Paginas: / /servicos/ /sistemas-para-discord/ /dashboards/ /sites/ /sobre-nos/ /seja-cord/ /seja-cliente/ /resultados/ /depoimentos/ /faq/ /contato/
+Seja Cord: /seja-cord/ (convite) > /seja-cord/formulario/ (termos + formulario) ; painel: /seja-cord/candidaturas/ (nao aparece no menu)
+A tabela "candidaturas" e criada sozinha no Neon no primeiro envio.
+Pendente no FAQ: textos "[ESCREVA AQUI ...]" (prazo dos projetos e Seja Cord) em faq/index.html.
