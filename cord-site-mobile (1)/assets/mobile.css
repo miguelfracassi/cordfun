@@ -1,0 +1,108 @@
+/* Cord - adaptação para celular/tablet. Sobrescreve estilos inline com !important. */
+html{-webkit-text-size-adjust:100%}
+body{overflow-x:hidden}
+img,video{max-width:100%}
+
+/* ---------- Tablet e abaixo ---------- */
+@media(max-width:900px){.wrap .wrap{padding-left:0!important;padding-right:0!important}}
+@media(max-width:900px){
+  .h2{font-size:40px!important}
+  h1.h2,.hero h1{font-size:48px!important}
+  .h2[style*="font-size:48px"],.h2[style*="font-size:44px"]{font-size:34px!important}
+
+  /* linhas de cards/colunas viram coluna */
+  .wrap[style*="display:flex"],
+  .wrap>div[style*="display:flex"]:not([style*="flex-direction:column"]):not([style*="justify-content:center"]):not([style*="flex-wrap"]),
+  .wrap>.card[style*="display:flex"][style*="justify-content:space-between"][style*="align-items:center"]{flex-direction:column!important;align-items:stretch!important;gap:16px!important}
+  .wrap div[style*="flex:1"]{flex:none!important}
+  .wrap .card{min-height:0!important;width:100%}
+  .card:has(video){min-height:420px!important}
+
+  /* grades */
+  div[style*="repeat(3,minmax(0,1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+
+  /* faixa de cartões 3D da home: rolagem horizontal */
+  div[style*="padding:70px 0 100px"]{justify-content:flex-start!important;overflow-x:auto;padding:40px 20px 70px!important;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  div[style*="padding:70px 0 100px"]::-webkit-scrollbar{display:none}
+  div[style*="padding:70px 0 100px"]>div{flex:none!important}
+}
+
+/* ---------- Celular ---------- */
+@media(max-width:640px){
+  .wrap{padding-left:16px!important;padding-right:16px!important}
+  .hero{margin:8px!important;border-radius:24px!important}
+  .h2{font-size:32px!important;line-height:1.1!important}
+  h1.h2,.hero h1{font-size:36px!important;line-height:1.08!important}
+  .h2[style*="font-size:48px"],.h2[style*="font-size:44px"]{font-size:28px!important}
+
+  /* topo / menu */
+  .hero>div:first-child{padding:10px 10px 0!important}
+  .hero>div:first-child>div:first-child{padding:8px 8px 8px 16px!important}
+  .hero a.lime{padding:10px 14px!important;font-size:14px!important;white-space:nowrap}
+  .hero button[aria-label="Abrir menu"]{width:44px!important;height:44px!important;flex:none}
+  .hero [role="img"]{width:92px!important;height:32px!important}
+  #menu>div{left:10px!important;right:10px!important;width:auto!important;top:72px!important;grid-template-columns:1fr!important;max-height:calc(100vh - 100px);overflow-y:auto}
+  .m{padding:14px 16px!important;font-size:18px!important}
+
+  /* títulos de página e hero */
+  .hero>div[style*="padding:80px 24px 0"]{padding:48px 20px 0!important}
+  .hero>div[style*="padding:70px 24px 120px"],
+  div[style*="padding:70px 24px 120px"]{padding:44px 20px 72px!important}
+  .hero p{font-size:16px!important}
+  .hero>div[style*="margin-top:30px"]{flex-direction:column;align-items:stretch;padding:0 20px}
+  .hero>div[style*="margin-top:30px"] a{text-align:center}
+
+  /* seções */
+  .wrap[style*="padding-top:120px"]{padding-top:64px!important}
+  .wrap[style*="padding-top:130px"]{padding-top:72px!important;padding-bottom:64px!important}
+  .wrap[style*="padding-top:90px"]{padding-top:56px!important;padding-bottom:56px!important}
+  .wrap[style*="padding-bottom:100px"]{padding-bottom:64px!important}
+  .wrap[style*="padding-bottom:90px"]{padding-bottom:56px!important}
+  .wrap[style*="margin-top:64px"]{margin-top:36px!important}
+  div[style*="padding:80px 0 90px"]{padding:48px 0 56px!important}
+  div[style*="margin:-60px 0 100px"]{margin:-20px 0 64px!important}
+
+  /* cards */
+  .card{padding:22px!important;border-radius:20px!important}
+  .card h3{font-size:24px!important}
+  .card p[style*="font-size:26px"]{font-size:21px!important}
+  .card p[style*="font-size:34px"]{font-size:24px!important}
+  [style*="font-size:96px"]{font-size:60px!important}
+  [style*="font-size:64px"]{font-size:48px!important}
+  .card:has(video){min-height:380px!important;padding:12px!important}
+  .card:has(video)>div{padding:18px!important}
+
+  /* grades -> 1 coluna */
+  div[style*="repeat(3,minmax(0,1fr))"]{grid-template-columns:1fr!important}
+  .wrap div[style*="repeat(2,minmax(0,1fr))"]:not(footer *){grid-template-columns:1fr!important}
+  div[style*="display:flex"][style*="gap:48px"]{flex-direction:column!important;gap:28px!important}
+
+  /* botões de CTA em largura total */
+  .wrap .card a.lime,.wrap .card a.ghost{text-align:center;font-size:16px!important;padding:14px 20px!important}
+  .wrap .card>div[style*="display:flex"][style*="gap:12px"]{flex-direction:column;width:100%}
+  .wrap a.lime[href*="discord"]:not(.card *){max-width:100%}
+  a[style*="margin-left:18px"]{display:block;margin:16px 0 0!important}
+
+  /* listas com check */
+  div[style*="padding:22px 26px"],div[style*="padding:18px 22px"]{padding:16px 18px!important;font-size:17px!important}
+
+  /* formulário */
+  input,textarea{font-size:16px!important} /* evita zoom no iOS */
+
+  /* FAQ */
+  #faq button{padding:20px 18px!important;font-size:18px!important}
+
+  /* depoimentos */
+  div[style*="flex-wrap:wrap"][style*="justify-content:center"]{justify-content:flex-start!important}
+
+  /* rodapé */
+  div[style*="padding:56px 48px 36px"]{padding:32px 22px 24px!important;margin:8px!important;border-radius:24px!important}
+  div[style*="padding:56px 48px 36px"]>div:first-child{flex-direction:column!important;gap:28px!important}
+  div[style*="padding:56px 48px 36px"] div[style*="repeat(2,minmax(0,1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px 20px!important;width:100%}
+  div[style*="padding:56px 48px 36px"]>div:last-child{flex-wrap:wrap;margin-top:32px!important}
+}
+
+@media(max-width:380px){
+  #menu>div{grid-template-columns:1fr!important}
+  h1.h2,.hero h1{font-size:32px!important}
+}
