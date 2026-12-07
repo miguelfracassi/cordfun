@@ -1,0 +1,8 @@
+Cord Engenharia de Software - desenho do site
+
+design/  -> as 12 paginas do desenho (arquivos .dc.html) e canvas.json (posicao das telas)
+assets/  -> logos, fotos e video usados (caminhos ja ajustados para ../assets/)
+
+Paginas: / , /servicos/ , /sistemas-para-discord/ , /dashboards/ , /sites/ , /sobre-nos/ , /seja-cord/ , /seja-cliente/ , /resultados/ , /depoimentos/ , /faq/ , /contato/
+
+Obs.: os arquivos .dc.html sao o desenho feito no canvas do Claude e precisam do visualizador dele para abrir.
